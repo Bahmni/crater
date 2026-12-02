@@ -86,16 +86,23 @@
     "allow-plugins": {
       "pestphp/pest-plugin": true
     },
-    "policy": {
-      "advisories": {
-        "ignore-id": {
-          "PKSA-cv56-2228-pzr6": "dompdf 2.x is the latest allowed by laravel-dompdf ^2 (Laravel 8); fixed in dompdf 3.1.6 which needs Laravel 9+. Follow-up to BAH-5238.",
-          "PKSA-6r8f-nxsb-67bq": "dompdf 2.x is the latest allowed by laravel-dompdf ^2 (Laravel 8); fixed in dompdf 3.1.6 which needs Laravel 9+. Follow-up to BAH-5238.",
-          "PKSA-gh7h-hhy4-byg7": "dompdf 2.x is the latest allowed by laravel-dompdf ^2 (Laravel 8); fixed in dompdf 3.1.6 which needs Laravel 9+. Follow-up to BAH-5238.",
-          "PKSA-mwt3-h9tv-kx78": "dompdf 2.x is the latest allowed by laravel-dompdf ^2 (Laravel 8); fixed in dompdf 3.1.6 which needs Laravel 9+. Follow-up to BAH-5238.",
-          "PKSA-hp6n-n4kz-21wk": "dompdf 2.x is the latest allowed by laravel-dompdf ^2 (Laravel 8); fixed in dompdf 3.1.6 which needs Laravel 9+. Follow-up to BAH-5238.",
-          "PKSA-mckv-s5hg-868k": "dompdf 2.x is the latest allowed by laravel-dompdf ^2 (Laravel 8); fixed in dompdf 3.1.6 which needs Laravel 9+. Follow-up to BAH-5238."
-        }
+    "audit": {
+      "ignore": {
+        "PKSA-cv56-2228-pzr6": "Fixed in dompdf 3.1.6, which needs Laravel 9+ (BAH-5250).",
+        "PKSA-6r8f-nxsb-67bq": "Fixed in dompdf 3.1.6, which needs Laravel 9+ (BAH-5250).",
+        "PKSA-gh7h-hhy4-byg7": "Fixed in dompdf 3.1.6, which needs Laravel 9+ (BAH-5250).",
+        "PKSA-mwt3-h9tv-kx78": "Fixed in dompdf 3.1.6, which needs Laravel 9+ (BAH-5250).",
+        "PKSA-hp6n-n4kz-21wk": "Fixed in dompdf 3.1.6, which needs Laravel 9+ (BAH-5250).",
+        "PKSA-mckv-s5hg-868k": "Fixed in dompdf 3.1.6, which needs Laravel 9+ (BAH-5250).",
+        "PKSA-yxbx-3c9s-cjt9": "No fix on Laravel 8.x (fixed in 10.48.29+); needs Laravel 10 follow-up of BAH-5250.",
+        "PKSA-b41t-wbzk-9q51": "No fix on Laravel 8.x (fixed in 10.48.29+); needs Laravel 10 follow-up of BAH-5250.",
+        "PKSA-d5tc-s1qs-h781": "No fix on Laravel 8.x (fixed in 10.48.29+); needs Laravel 10 follow-up of BAH-5250.",
+        "PKSA-m5cs-t1y6-qpcs": "No fix on Laravel 8.x (fixed in 10.48.29+); needs Laravel 10 follow-up of BAH-5250.",
+        "PKSA-3r5d-mb8f-1qw9": "No fix on Laravel 8.x (fixed in 10.48.29+); needs Laravel 10 follow-up of BAH-5250.",
+        "PKSA-8qx3-n5y5-vvnd": "No fix on Laravel 8.x (fixed in 10.48.29+); needs Laravel 10 follow-up of BAH-5250.",
+        "PKSA-w9tt-7782-78jx": "Flysystem 1.x is pinned by Laravel 8; fixed in Flysystem 3.x, which needs Laravel 9+ (BAH-5250).",
+        "PKSA-mrgr-9pdf-y591": "Fixed in spatie/laravel-medialibrary 11.23.0+, which needs Laravel 10+; follow-up of BAH-5250.",
+        "PKSA-88bj-c5ky-3pr6": "Fixed in spatie/laravel-medialibrary 11.23.0+, which needs Laravel 10+; follow-up of BAH-5250."
       }
     }
   },
