@@ -15,7 +15,7 @@ class ShowReceiptController extends Controller
      */
     public function __invoke(Expense $expense)
     {
-        $this->authorize('view', $expense);
+        $this->authorizeForCompany('view', $expense, $expense->company_id);
 
         if ($expense) {
             $media = $expense->getFirstMedia('receipts');
